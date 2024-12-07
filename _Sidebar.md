@@ -1,5 +1,5 @@
 ### User guide:
-* [200 words overview](#200-overview-overview)
+* [200 words overview](https://github.com/Julian52575/R-Type/wiki/200-overview-overview)
 * Creating an entity
 * Adding a custom component
 
