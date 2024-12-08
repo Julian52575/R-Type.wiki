@@ -5,7 +5,10 @@
 - conan
 - python
 - g++ (Check [this](https://phoenixnap.com/kb/install-gcc-windows) for windows)
-- MSBuild (for windows only). See the build tool section [here](https://visualstudio.microsoft.com/fr/downloads/).
+- ~~MSBuild (for windows only). See the build tool section [here](https://visualstudio.microsoft.com/fr/downloads/)~~.
+- Ninja (installing with choco is the easiest way)
+
+
 2. Go to the `game_engine-release` branch.
 3. This step varies on your operating system:
     - _For linux users_, run `install.sh`.
@@ -24,3 +27,4 @@
         ```
         3. Run `install.ps1`
 4. Enjoy ! You can now link the `librengine` and include the `<Rengine/Rengine.hpp>` header !
+
