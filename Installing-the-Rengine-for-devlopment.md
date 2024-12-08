@@ -3,7 +3,7 @@
 - pip
 - cmake
 - conan
-- MSBuild (for windows only)
+- MSBuild (for windows only). See the build tool section [here](https://visualstudio.microsoft.com/fr/downloads/).
 2. Go to the `game_engine-release` branch.
 3. This step varies on your operating system:
     - _For linux users_, run `install.sh`.
