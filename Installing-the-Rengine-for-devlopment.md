@@ -3,6 +3,7 @@
 - pip
 - cmake
 - conan
+- python
 - g++ (Check [this](https://phoenixnap.com/kb/install-gcc-windows) for windows)
 - MSBuild (for windows only). See the build tool section [here](https://visualstudio.microsoft.com/fr/downloads/).
 2. Go to the `game_engine-release` branch.
