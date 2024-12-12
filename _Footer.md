@@ -1,1 +1,1 @@
-Rengine © 2024
+Rengine © 2024. [Go back to the main page](https://github.com/Julian52575/R-Type/wiki)
