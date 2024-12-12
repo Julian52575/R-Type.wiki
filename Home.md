@@ -13,5 +13,5 @@
 
 ## Check out the projects home page here !   
 
-* R-Engine project page
-* R-Type page
+* [R-Engine project home page](https://github.com/Julian52575/R-Type/wiki/R%E2%80%90Engine-Project-Home)
+* [R-Type remake home page](https://github.com/Julian52575/R-Type/wiki/R%E2%80%90Type-Remake-Home)
