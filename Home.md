@@ -2,14 +2,14 @@
 
 ## Here's Everything this wiki covers:
 * For Users:
-     * R-Engine overview in 200 words.
+     * [R-Engine overview in 200 words or less](https://github.com/Julian52575/R-Type/wiki/200-overview-overview)
      * Tutorials:
-         * Creating an entity
-         * Adding a custom component 
+         * [Creating an entity](https://github.com/Julian52575/R-Type/wiki/Creating-an-entity)
+         * [Adding a custom component](https://github.com/Julian52575/R-Type/wiki/Adding-a-custom-component)
 * For Collaborators:
-     * Code of Conduct
-     * Repository overview
-     * Set up the dev environment
+     * [Rules](https://github.com/Julian52575/R-Type/wiki/Collaboration-Rules)
+     * [Repository overview](https://github.com/Julian52575/R-Type/wiki/Repository-Overview)
+     * [Set up the dev environment](https://github.com/Julian52575/R-Type/wiki/Setting-up-the-development-environment)
 
 ## Check out the projects home page here !   
 
