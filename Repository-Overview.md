@@ -1,6 +1,7 @@
 This repository is home of multiple projects:
-- R_engine: The rengine library.
+- R-engine: The rengine library.
 - R-Type: A remake of the [arcade classic](https://en.wikipedia.org/wiki/R-Type) using the rengine.
+- Mystery game: Coming soon !
  
 
 **Release branch**:
