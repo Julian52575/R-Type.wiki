@@ -63,7 +63,7 @@ Example line: `"2": "entities/player.json"`
 
 ## Creating a release build 
 
-Go to the `installer` branch and run either `compile.sh` or `compile.ps1` depending on the desired OS. 
+Go to the `installer` branch and run either `compile.sh` or `compile.ps1` depending on the desired OS target. 
 
 
 
