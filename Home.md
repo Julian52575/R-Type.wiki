@@ -1,6 +1,6 @@
-Welcome to the R-Engine wiki!
+# Welcome to the R-Engine wiki!
 
-Here's Everything this wiki covers:
+## Here's Everything this wiki covers:
 * For Users:
      * R-Engine overview in 200 words.
      * Tutorials:
@@ -10,3 +10,8 @@ Here's Everything this wiki covers:
      * Code of Conduct
      * Repository overview
      * Set up the dev environment
+
+## Check out the projects home page here !   
+
+* R-Engine project page
+* R-Type page
