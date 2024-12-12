@@ -8,7 +8,7 @@
 - Ninja (for windows only). (installing with choco is the easiest way)
 
 
-2. Go to the `game_engine-release` branch.
+2. Go to the `game_engine-dev` branch.
 3. This step varies on your operating system:
     - _For linux users_, run `install.sh`.
     - _For windows users_ : 
