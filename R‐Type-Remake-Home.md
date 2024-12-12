@@ -2,6 +2,7 @@ Summary:
 - [Misc](#Misc)
 - [Overview](#Overview)
 - [Configuring a entity](#Configuring-an-entity)
+- [Creating a release build](#Creating-a-release-build)
 
 --------------
 # R-Type Remake
@@ -60,10 +61,9 @@ The R-Type remake uses the rengine. Each entity has a configuration based on thi
 The `assets/entities/entities.json` file maps a configurationId to the configurationPath to ease communication with the server.     
 Example line: `"2": "entities/player.json"`
 
+## Creating a release build 
 
-
-
-
+Go to the `installer` branch and run either `compile.sh` or `compile.ps1` depending on the desired OS. 
 
 
 
