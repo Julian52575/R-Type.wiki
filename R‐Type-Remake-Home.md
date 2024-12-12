@@ -1,1 +1,70 @@
-This is the rtype
+Summary:
+- [Misc](#Misc)
+- [Overview](#Overview)
+- [Configuring a entity](#Configuring-an-entity)
+
+--------------
+# R-Type Remake
+## Misc
+- Dev branches: `rtype_game-dev`, `rtype_server-dev`
+ 
+## Overview
+The R-Type remake uses the rengine. Each entity has a configuration based on this template:
+
+## Configuring an entity
+``` json
+{
+    "sprite": {
+        "path": "assets/images/player.png",
+        "scale": {
+            "x": 1.0,
+            "y": 1.0
+        },
+        "origin": {
+            "x": 0,
+            "y": 0
+        }
+    },
+    "position": {
+        "x": 0,
+        "y": 0
+    },
+    "velocity": {
+        "x": 5,
+        "y": 0
+    },
+    "animations": {
+        "frameRect": {
+            "x": 0,
+            "y": 0,
+            "width": 160,
+            "height": 287
+        },
+        "frameCount": 9,
+        "frameDuration": 0.1
+    },
+    "hitbox": {
+        "size": {
+            "x": 80,
+            "y": 40
+        },
+        "offset": {
+            "x": -40,
+            "y": -5
+        }
+    }
+}
+```
+#### `assets/entities/entities.json` 
+
+The `assets/entities/entities.json` file maps a configurationId to the configurationPath to ease communication with the server.     
+Example line: `"2": "entities/player.json"`
+
+
+
+
+
+
+
+
+
