@@ -1,11 +1,10 @@
 1. Install the dependencies:
 - git
-- pip
-- cmake
-- conan
 - python
-- g++ (Check [this](https://phoenixnap.com/kb/install-gcc-windows) for windows)
-- Ninja (for windows only). (installing with choco is the easiest way)
+- pip
+- [cmake](https://cmake.org/download/)
+- [conan](https://conan.io/downloads)
+- stdc++.lib 
 
 
 2. Go to the `game_engine-dev` branch.
