@@ -4,7 +4,7 @@
 - pip
 - [cmake](https://cmake.org/download/)
 - [conan](https://conan.io/downloads)
-- stdc++.lib 
+- ninja (for windows)
 
 
 2. Go to the `game_engine-dev` branch.
