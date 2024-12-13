@@ -62,7 +62,11 @@ The `assets/entities/entities.json` file maps a configurationId to the configura
 Example line: `"2": "entities/player.json"`
 
 ## Creating a release build 
-
+### Dependencies 
+- CMake
+- Conan
+- [Wix toolset for windows](https://wixtoolset.org/docs/intro/)
+### Tutorial
 Go to the `installer` branch and run either `compile.sh` or `compile.ps1` depending on the desired OS target. 
 
 
