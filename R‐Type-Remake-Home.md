@@ -1,7 +1,9 @@
 Summary:
 - [Misc](#Misc)
 - [Overview](#Overview)
-- [Configuring a entity](#Configuring-an-entity)
+- [Configuring](#Configuring)
+    - [Configuring an entity](#Configuring-an-entity)
+    - [Configuring a level](#Configuring-a-level)
 - [Creating a release build](#Creating-a-release-build)
 - [Client-Server communication RFC](#Client-Server-communication-RFC)
 
@@ -14,7 +16,9 @@ Summary:
 The R-Type remake uses the rengine. It is a multiplayer online game. 
 Each entity has a configuration based on this template:
 
-## Configuring an entity
+## Configuring
+
+### Configuring an entity
 ``` json
 {
     "sprite": {
@@ -62,6 +66,20 @@ Each entity has a configuration based on this template:
 
 The `assets/entities/entities.json` file maps a configurationId to the configurationPath to ease communication with the server.     
 Example line: `"2": "entities/player.json"`
+
+### Configuring a level
+
+``` json
+{
+	"entities": [
+		{"position": {"x": 820, "y": 261}, "entity": "entities/dragon_noir.json", "spawntime": 1},
+		{"position": {"x": 820, "y": 316}, "entity": "entities/dragon_rouge.json", "spawntime": 1},
+		{"position": {"x": 820, "y": 267}, "entity": "entities/dragon_noir.json", "spawntime": 1},
+		{"position": {"x": 820, "y": 71}, "entity": "entities/dragon_noir.json", "spawntime": 2},
+		{"position": {"x": 820, "y": 369}, "entity": "entities/dragon_noir.json", "spawntime": 5}
+	]
+}
+```
 
 ## Creating a release build 
 ### Dependencies 
