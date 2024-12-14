@@ -3,6 +3,7 @@ Summary:
 - [Overview](#Overview)
 - [Configuring a entity](#Configuring-an-entity)
 - [Creating a release build](#Creating-a-release-build)
+- [Client-Server communication RFC](#Client-Server-communication-RFC)
 
 --------------
 # R-Type Remake
@@ -10,7 +11,8 @@ Summary:
 - Dev branches: `rtype_game-dev`, `rtype_server-dev`
  
 ## Overview
-The R-Type remake uses the rengine. Each entity has a configuration based on this template:
+The R-Type remake uses the rengine. It is a multiplayer online game. 
+Each entity has a configuration based on this template:
 
 ## Configuring an entity
 ``` json
@@ -69,6 +71,5 @@ Example line: `"2": "entities/player.json"`
 ### Tutorial
 Go to the `installer` branch and run either `compile.sh` or `compile.ps1` depending on the desired OS target. 
 
-
-
-
+## Client-Server communication RFC
+Find the RFC [here](https://github.com/Julian52575/R-Type/wiki/R%E2%80%90Type-Remake-Client%E2%80%90Server-Communication-RFC).
