@@ -3,6 +3,7 @@
     - [Setting up the Rengine](#Setting-up-the-Rengine)
     - [Displaying the player](#Display-player)
     - [Manage user inputs](#User-input)
+- [Configuration json](#json)
 - [Code](#Code)
 - [Result](#Result)
 -------------
@@ -84,7 +85,54 @@ static void processInput(Rengine::Rengine& rengine, float deltaTime)
     );
 }
 ```
-
+## Json
+Here is the `player.json` used in this example:    
+_Note: The `animations` and `hitbox` fields are set to match our `player.png` sprite._ 
+```
+{
+    "controllable": true,
+    "position": {
+        "x": 0,
+        "y": 0
+    },
+    "velocity": {
+        "x": 100,
+        "y": 100
+    },
+    "attack": {
+        "damage": 10,
+        "cooldown": 0.5
+    },
+    "sprite": {
+        "path": "player.png",
+        "origin": {
+            "x": 80,
+            "y": 143.5
+        }
+    },
+    "animations": {
+        "frameRect": {
+            "x": 0,
+            "y": 0,
+            "width": 160,
+            "height": 287
+        },
+        "frameCount": 9,
+        "frameDuration": 0.08
+    },
+    "group": ["player"],
+    "hitbox": {
+        "size": {
+            "x": 70,
+            "y": 30
+        },
+        "offset": {
+            "x": -30,
+            "y": 0
+        }
+    }
+}
+```
 ## Code
 ```
 #include <SFML/System/Clock.hpp>
