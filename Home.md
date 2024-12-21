@@ -10,6 +10,7 @@
      * [Rules](https://github.com/Julian52575/R-Type/wiki/Collaboration-Rules)
      * [Repository overview](https://github.com/Julian52575/R-Type/wiki/Repository-Overview)
      * [Set up the dev environment](https://github.com/Julian52575/R-Type/wiki/Setting-up-the-development-environment)
+     * [Rengine Technical Specifications](https://github.com/Julian52575/R-Type/wiki/Rengine-Technical-Specifications)
 
 ## Check out the projects home page here !   
 
