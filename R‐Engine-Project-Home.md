@@ -10,6 +10,6 @@
     6. `make`
     7. `make install` (with system rights).
 2. Go to the `tests` folder
-3. Either create a new file or update an existing one
+3. Either create a new file ending with `_t.cpp` or update an existing one
     - When creating a new file, update `tests_run.sh` with the new test
 4. Run all the tests using `tests_run.sh`
