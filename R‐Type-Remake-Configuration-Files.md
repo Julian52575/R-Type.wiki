@@ -10,7 +10,7 @@ We are using the `nlohmann/json.hpp` lib to parse them.
 
 # Attack 
 Here are 2 examples of attack configuration: 
-```
+``` json
 {
     "attack": {
         "type": "buff",
@@ -44,11 +44,11 @@ Here are 2 examples of attack configuration:
     }
 }
 ```
-```
+``` json
 {
     "attack": {
         "type": "shoot",
-        "cooldown": 0.5s,
+        "cooldown": 0.5,
         "missiles": [
             {
                 "json": "entities/missiles1.json",
