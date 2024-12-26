@@ -5,8 +5,9 @@
 
 -------
 # Overview 
-All configuration are json files. 
-We are using the `nlohmann/json.hpp` lib to parse them. 
+All configuration are json files.    
+We are using the `nlohmann/json.hpp` lib to parse them.    
+All time are noted in seconds.    
 
 # Attack 
 Here are 2 examples of attack configuration: 
