@@ -1,5 +1,11 @@
 # Summary
 - [Overview](#Overview)
+- [Creating a component](#Creating-a-component)
+    1. Creating the structure and class
+    2. Adding it to the ECS
+    3. Adding it to an entity
+    4. Creating a system to use this component
+    5. Calling this system
 
 # Overwiew
 
@@ -87,7 +93,7 @@ class Sprite {
     }
 ```
 5. Call this system:
-```
+``` cpp
     void runFrameExample(Rengine::ECS& ecs)
     {
         ecs.runComponentFunction<Sprite>();
