@@ -72,6 +72,8 @@ class Sprite {
     }
 ```
 4. Creating a system to use this component and bind it:
+
+The system will be called one time for each of the entity that owns a Sprite component    
 ``` cpp
     // This function follows the standard parameter format for systems. You can add more parameters if you need.
     void renderSpriteSystem(Rengine::ESC& ecs, Sprite& spriteComponent, Rengine::Entity& entity)
