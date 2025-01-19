@@ -1,4 +1,9 @@
-# Creating an entity
+Summary:
+- [Creating an entity](#Creating-an-entity)
+- [Removing an entity](#Removing-an-entity)
+- [Best practice](#Best-practice)
+
+## Creating an entity
 
 ``` c++
 Rengine::ECS& createEntity(void)
@@ -12,7 +17,7 @@ Rengine::ECS& createEntity(void)
 
 ```
 
-# Removing an entity
+## Removing an entity
 
 ``` cpp
 bool removeEntity(Rengine::ECS& ecs, Rengine::Entity& entity)
@@ -26,3 +31,6 @@ bool removeEntity(Rengine::ECS& ecs, Rengine::Entity& entity)
 
 ```
 
+## Best practice
+
+It's best to store the id instead of the reference using `int(entity)`.
