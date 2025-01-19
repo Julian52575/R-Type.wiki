@@ -3,6 +3,8 @@ Summary:
 - [Removing an entity](#Removing-an-entity)
 - [Best practice](#Best-practice)
 
+------------------
+
 ## Creating an entity
 
 ``` c++
