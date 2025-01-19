@@ -67,7 +67,7 @@ class Sprite {
          entity.addComponent<Sprite>(specs);
 
          // The function passed as a parameter will be automatically called when the entity is destroyed in any context.
-
+         // Destroying component is essential to avoid undefined behavior due to inheritance 
          entity.setComponentsDestroyFunction(removeSpriteFromEntity);
     }
 ```
