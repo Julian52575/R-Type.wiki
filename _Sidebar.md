@@ -1,6 +1,6 @@
 ### User guide:
 * [Creating an entity](https://github.com/Julian52575/R-Type/wiki/Creating-an-entity)
-* [Adding a custom component](https://github.com/Julian52575/R-Type/wiki/Adding-a-custom-component)
+* [Using components](https://github.com/Julian52575/R-Type/wiki/Using-components)
 
 ### Collaborators guide:
 * [Rules](https://github.com/Julian52575/R-Type/wiki/Collaboration-Rules)
