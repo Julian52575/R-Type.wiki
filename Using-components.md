@@ -29,6 +29,10 @@ class Sprite {
         this->_sprite = Rengine::Graphics::GraphicManagerSingle::get().createSprite(specs);  // create the sprite using the graphic manager
     }
     ~Sprite(void) = default;
+    std::shared_ptr<Rengine::Graphcis::ASprite>& getSprite(void) const noexcept
+    {
+        return this->_sprite;
+    }
 
     private:
         std::shared_ptr<Rengine::Graphics::ASprite> _sprite = nullptr;
@@ -61,8 +65,36 @@ class Sprite {
          entity.setComponentsDestroyFunction(removeSpriteFromEntity);
     }
 ```
-4. Create a function tto 
+4. Creating a system to use this component and bind it:
+``` cpp
+    // This function follows the standard parameter format for systems. You can add more parameters if you need.
+    void renderSpriteSystem(Rengine::ESC& ecs, Sprite& spriteComponent, Rengine::Entity& entity)
+    {
+         Rengine::Graphics::GraphicManager& manager = Rengine::Graphics::GraphicManagerSingletone::get().getWindow();
+         Position& position = entity.getComponent<Position>();  // will throw an exception that will be catch and ignore by the ECS
+                                                                // if entity has no Position component.
 
+         manager.addToRender(spriteComponent.getSprite(), {position.x, position.y});
+    }
+
+    void addSpriteFunctionToECS(Rengine::ECS& ecs)
+    {
+         ecs.setComponentFunction<Sprite>(renderSpriteSystem);  
+         // You can add a function that needs more parameters like this :
+         // Creating a std::function first is necessary for the compiler to resolve the template
+         // std::function<void(Rengine::ECS&, Sprite&, Rengine::Entity&, float> fun = renderSpriteSystemWithFloat;
+         // ecs.setComponentFunction<Sprite, float>(fun);
+    }
+```
+5. Call this system:
+```
+    void runFrameExample(Rengine::ECS& ecs)
+    {
+        ecs.runComponentFunction<Sprite>();
+        // Calling with another parameter
+        // ecs.runComponentFunction<Sprite, float>(3.14f);
+    }
+```
 
 
 
