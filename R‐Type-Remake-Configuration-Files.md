@@ -3,6 +3,7 @@
 - [Attack](#Attack)
 - [Entities](#Entities)
 - [Levels](#Levels)
+- [Scripts](#scrips)
 
 -------
 # Overview 
@@ -196,3 +197,34 @@ And an explanation:
     }
 }
 ```
+
+# Scripts
+```
+EntityActionTypeMove = 0x00
+EntityActionTypeShoot1 = 0x01
+EntityActionTypeShoot2 = 0x02
+EntityActionTypeShoot3 = 0x03
+EntityActionTypeDodge = 0x04
+EntityActionTypeBarrier = 0x05
+EntityActionTypeDeath = 0x06
+EntityActionTypeUltimate = 0x07
+EntityActionTypeInvalid = 0xff
+math.randomseed(os.time())
+time = 0.0
+
+function updateDeltatime(deltatime)  -- float deltatime
+    time = time + deltatime
+end  -- return values are ignored
+
+function move(pos_x, pos_y)
+    return {10, 0} -- return x, y  -- float get converted to int automatically by the api
+end
+
+function shoot(shoot1TimeBuffer, shoot2TimeBuffer, shoot3TimeBuffer)
+    return EntityActionTypeShoot3
+end
+```
+The lua scripts must have at least 3 functions that are called each frame:    
+- updateDeltatime(float deltatime): is called with the time passed (in seconds) since the last call. No return  
+- move(float x, float y): is called with the entity position. Returns an array with the x and the y velocity .
+- shoot: is called with the time since the last use of each shoot. Returns one of the entity action defined in the rfc.
