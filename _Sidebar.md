@@ -1,5 +1,5 @@
 ### User guide:
-* [Creating an entity](https://github.com/Julian52575/R-Type/wiki/Creating-an-entity)
+* [Creating an entity](https://github.com/Julian52575/R-Type/wiki/Using-entities)
 * [Using components](https://github.com/Julian52575/R-Type/wiki/Using-components)
 
 ### Collaborators guide:
