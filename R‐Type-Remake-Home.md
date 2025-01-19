@@ -22,6 +22,7 @@ See the configuration guide [here](https://github.com/Julian52575/R-Type/wiki/R%
 - CMake
 - Conan
 - [Wix toolset for windows](https://wixtoolset.org/docs/intro/)
+- MSVC for windows
 ### Tutorial
 Go to the `installer` branch and run either `compile.sh` or `compile.ps1` depending on the desired OS target. 
 
