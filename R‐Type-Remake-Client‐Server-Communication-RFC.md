@@ -143,6 +143,7 @@ The client must only be in control of a single entity at any time. It may create
     - 5, GameInfo             , Broadcast game information                            , Name + Time started + UUID + Number of player
     - 6, RequestGamesInfo     , Request information about all games                   , None
     - 7, JoinGame             , Request to join a specific game                       , UUID of the game
+```
 
 3.2 Message Format
 -------------------
