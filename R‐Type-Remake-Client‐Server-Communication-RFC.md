@@ -135,14 +135,14 @@ The client must only be in control of a single entity at any time. It may create
 ```
 - `Lobby`:
 ```
-    - 0, GameCreated          , Broadcast Game created                                , Name + Time started + UUID + Number of player
-    - 1, GameDeleted          , Broadcast Game deleted                                , UUID
-    - 2, GameUpdated          , Broadcast Game updated                                , Name + Time started + UUID + Number of player
-    - 3, CreateGame           , Request to create a new game                          , Name of the game
-    - 4, RequestedGame        , Response to a specific game request                   , Ip and port of the game
-    - 5, GameInfo             , Broadcast game information                            , Name + Time started + UUID + Number of player
+    - 0, GameCreated          , Broadcast Game created                                , Name + Time started + UUID + Number of player    , 15 + 64 + 16 + 2
+    - 1, GameDeleted          , Broadcast Game deleted                                , UUID                                             , 2
+    - 2, GameUpdated          , Broadcast Game updated                                , Name + Time started + UUID + Number of player    , 15 + 64 + 16 + 2
+    - 3, CreateGame           , Request to create a new game                          , Name of the game                                 , 15
+    - 4, RequestedGame        , Response to a specific game request                   , UDP and TCP port of the game                     , 2 + 2
+    - 5, GameInfo             , Broadcast game information                            , Name + Time started + UUID + Number of player    , 15 + 64 + 16 + 2
     - 6, RequestGamesInfo     , Request information about all games                   , None
-    - 7, JoinGame             , Request to join a specific game                       , UUID of the game
+    - 7, JoinGame             , Request to join a specific game                       , UUID of the game                                 , 16
 ```
 
 3.2 Message Format
