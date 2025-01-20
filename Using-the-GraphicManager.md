@@ -36,7 +36,7 @@ std::shared_ptr<Rengine::Graphics::ASprite> createSprite(const std::string& text
 ```
 
 ## Creating a sound
-```
+``` cpp
 std::shared_ptr<Rengine::Graphics::ASound> createSound(const std::string& soundPath)
 {
     Rengine::Graphics::GraphicManager manager = Rengine::Graphics::GraphicManagerSingletone::get();
@@ -51,3 +51,29 @@ std::shared_ptr<Rengine::Graphics::ASound> createSound(const std::string& soundP
 ```
 
 ## Creating a text
+
+``` cpp
+std::shared_ptr<Rengine::Graphics::AText> createText(const std::string& message, const std::string& fontPath)
+{
+    Rengine::Graphics::GraphicManager manager = Rengine::Graphics::GraphicManagerSingletone::get();
+    Rengine::Graphics::TextSpecs specs;
+
+    specs.message = message;
+    specs.color = {255, 0, 0};  // message will be red
+    specs.fontPath = fontPath;
+    specs.style = Rengine::Graphics::TextStyle::TextStyleBold | Rengine::Graphics::TextStyle::TextStyleUnderline;  // message will be bold and underlined
+    // specs.style = Rengine::Graphics::TextStyle::TextStyleRegular
+    return manager.createText(specs);
+}
+```
+
+
+
+
+
+
+
+
+
+
+
