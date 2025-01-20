@@ -1,6 +1,7 @@
 ### User guide:
 * [Creating an entity](https://github.com/Julian52575/R-Type/wiki/Using-entities)
 * [Using components](https://github.com/Julian52575/R-Type/wiki/Using-components)
+* [Using the graphic manager](https://github.com/Julian52575/R-Type/wiki/Using-the-GraphicManager)
 
 ### Collaborators guide:
 * [Rules](https://github.com/Julian52575/R-Type/wiki/Collaboration-Rules)
