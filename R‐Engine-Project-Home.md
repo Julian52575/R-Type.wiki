@@ -4,6 +4,7 @@ Summary
 - [Write unit tests](#Write-unit-tests)
 
 ## Guide
+This page is for collaborators, if you're a user, check these guide:
 Learn about entities [here](https://github.com/Julian52575/R-Type/wiki/Using-entities).    
 Then, learn about components [here](https://github.com/Julian52575/R-Type/wiki/Using-components).    
 Finally, learn about the utilities [here](https://github.com/Julian52575/R-Type/wiki/Using-the-GraphicManager).
