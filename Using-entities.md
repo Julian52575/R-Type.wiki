@@ -32,6 +32,7 @@ bool removeEntity(Rengine::ECS& ecs, Rengine::Entity& entity)
 }
 
 ```
+Now that you now how to create an entity, learn how to create its components [here](https://github.com/Julian52575/R-Type/wiki/Using-components).
 
 ## Best practice
 
