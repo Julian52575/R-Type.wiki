@@ -1,26 +1,16 @@
-### Every feature in the Rengine are separated in multiple groups depending on how important they are: 
-#### - [Must:](#Must) 
-    - These feature must be provided to the user for the Rengine to be considered complete.
-#### - [Should:](#Should)  
-#### - [Could:](#Could) 
-#### - [Must NOT:](#Must-NOT) 
+### You must follow these specifications if you wish to contribute to the Rengine.
 
 ------------------------
-## Must: 
-- Be [ECS](https://en.wikipedia.org/wiki/Entity_component_system) based. 
+## Must:  
 - Be easy to use and understand. 
+- Be documented.
+- Be as optimized as possible without having tradeoff for the end user.
 - Be generic enough to be used for (almost) any type of game. 
-- Provide networking capabilities to the user (such as a class or functions...).  
-
-## Should: 
-- 
-
-## Could: 
-- 
 
 ## Must NOT: 
 - Have memory leaks. 
 - Have memory errors. 
+- Have random crashes.
 
 
 
