@@ -133,6 +133,16 @@ The client must only be in control of a single entity at any time. It may create
     - 7, InfoDirection        , Facing direction of the entity                        , Direction (see define)                           , 1      ;
     - 8, NewEntity            , New entity created                                    , Configuration Id + In-Game Id + X + Y            , 2 + 2 + 2 + 2;
 ```
+- `Lobby`:
+```
+    - 0, GameCreated          , Broadcast Game created                                , Name + Time started + UUID + Number of player
+    - 1, GameDeleted          , Broadcast Game deleted                                , UUID
+    - 2, GameUpdated          , Broadcast Game updated                                , Name + Time started + UUID + Number of player
+    - 3, CreateGame           , Request to create a new game                          , Name of the game
+    - 4, RequestedGame        , Response to a specific game request                   , Ip and port of the game
+    - 5, GameInfo             , Broadcast game information                            , Name + Time started + UUID + Number of player
+    - 6, RequestGamesInfo     , Request information about all games                   , None
+    - 7, JoinGame             , Request to join a specific game                       , UUID of the game
 
 3.2 Message Format
 -------------------
