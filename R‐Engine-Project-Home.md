@@ -1,4 +1,13 @@
+Summary
+- [Structure](#Structure)
 - [Write unit tests](#Write-unit-tests)
+
+## Structure
+The rengine has 4 namespaces:
+- `Rengine`: The namespace for the ecs.    
+- `RNG`: The namespace for the rng function.    
+- `UUID`: The namespace for the unique identifier.
+- `Graphics`: The namespace for the graphical library wrapper.
 
 ## Write unit tests
 1. Install google test:
