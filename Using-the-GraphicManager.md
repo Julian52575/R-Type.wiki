@@ -1,7 +1,11 @@
 Summary
-- [lol](#lol)
+- Creation
+    - [Creating a sprite / shape](#Creating-a-sprite-/-shape)
+    - [Creating a sound](#Creating-a-sound)
+    - [Creating a text](#Creating-a-text)
+- [Usage](#usage)
 
-## Creating a sprite
+## Creating a sprite / shape
 ``` cpp
 #include <rengine/RengineGraphics.hpp>
 
@@ -67,7 +71,20 @@ std::shared_ptr<Rengine::Graphics::AText> createText(const std::string& message,
 }
 ```
 
+## Usage 
 
+Use the overloaded method `addToRender` to display your sprite or your text.    
+Your sound can be play using its `play()` method.
+``` cpp
+void renderButton(std::shared_ptr<Rengine::Graphics::ASprite> rectangle, std::shared_ptr<Rengine::Graphics::AText> text)
+{
+    Rengine::Graphics::GraphicManager manager = Rengine::Graphics::GraphicManagerSingletone::get();
+
+    manager.addToRender(rectangle, {500, 500});
+    manager.addToRender(text, {500 + 50, 500 + 50});
+}
+
+```
 
 
 
