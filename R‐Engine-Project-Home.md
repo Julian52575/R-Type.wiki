@@ -1,6 +1,12 @@
 Summary
+- [Guide](#guide)
 - [Structure](#Structure)
 - [Write unit tests](#Write-unit-tests)
+
+## Guide
+Learn about entities [here](https://github.com/Julian52575/R-Type/wiki/Using-entities).    
+Then, learn about components [here](https://github.com/Julian52575/R-Type/wiki/Using-components).    
+Finally, learn about the utilities [here](https://github.com/Julian52575/R-Type/wiki/Using-the-GraphicManager).
 
 ## Structure
 The rengine has 4 namespaces:
