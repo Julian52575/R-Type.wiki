@@ -4,7 +4,7 @@
 * For Users:
      * [R-Engine overview in 200 words or less](https://github.com/Julian52575/R-Type/wiki/200-overview-overview)
      * Tutorials:
-         * [Creating an entity](https://github.com/Julian52575/R-Type/wiki/Creating-an-entity)
+         * [Using entities](https://github.com/Julian52575/R-Type/wiki/Using-entities)
          * [Adding a custom component](https://github.com/Julian52575/R-Type/wiki/Adding-a-custom-component)
 * For Collaborators:
      * [Rules](https://github.com/Julian52575/R-Type/wiki/Collaboration-Rules)
